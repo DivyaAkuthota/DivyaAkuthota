@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Divya — Senior iOS Engineer
 
-<!--
-**DivyaAkuthota/DivyaAkuthota** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Over the past 9 years, I've built mobile experiences and core infrastructure at scale—working on **Apple's iOS Health infrastructure**, **Facebook Stories & Reels editing at Meta**, and **Bank of America's flagship iOS app**.
 
-Here are some ideas to get you started:
+Today, I'm expanding up and down the stack: diving deeper into **Python and backend engineering**, building **end-to-end iOS apps accelerated by AI tools**, and exploring **Android development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### What I'm Working On
+- **End-to-End Mobile & Desktop Apps:** Shipping native Apple experiences from concept to deployment using Swift, SwiftUI, and AI-assisted development workflows.
+- **Systems & Automation:** Building Python utilities, local-first tools, and backend services with PostgreSQL.
+- **Cross-Platform Exploration:** Expanding from iOS into Android app architecture and development.
+
+#### Tech Stack
+- **Mobile & Desktop:** Swift, SwiftUI, UIKit, Xcode, Instruments, Kotlin / Android *(exploring)*
+- **Backend & Data:** Python, PostgreSQL, REST APIs, Distributed Systems
+- **AI & Developer Tooling:** Local LLMs (Ollama), AI Agents, CLI Automation, Git
+
+---
+
+#### Connect
+[LinkedIn](https://www.linkedin.com/in/divyaakuthota/) • [Email](mailto:divya.vn334@gmail.com) • [Email-ALT](mailto:divyaakuthota91@gmail.com) 
